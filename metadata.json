@@ -1,0 +1,8 @@
+{
+  "name": "ProSmart Smart Home Drawing Analyzer",
+  "description": "Professional architectural & electrical drawing analyzer and Zigbee RF wave planner for ProSmart Egypt, accurately counting gang switches, shutters, and AC controls with interactive CAD inspection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
