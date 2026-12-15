@@ -30,4 +30,6 @@ The Worker name must stay `prosmart-switches-analyzer` to match `wrangler.jsonc`
 - `npx tsc --noEmit` clean.
 - Worker routing tested locally: asset passthrough, 405 on GET /api, 400 without an image,
   503 with a clear message when the secret is missing.
-- Not yet verified: a real Gemini analysis through the Worker (needs the key).
+- `npx wrangler deploy --dry-run`: bundles clean (34.7 KiB, 9.6 KiB gzip), sees the ASSETS binding
+  and the 7 built asset files.
+- Not yet verified: a real Gemini analysis through the Worker (needs the key), and the live deploy.
